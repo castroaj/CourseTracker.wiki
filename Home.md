@@ -6,7 +6,7 @@
 # The Product
 ## How to Use
 1. Launch Application
-![Main Page](https://imgur.com/a/5cq6Tji)
+![Main Page](https://i.imgur.com/rs5XlWi.png)
 2. Enter Information
 3. Adjust Preferences
 4. (Optional) Save Preferences
