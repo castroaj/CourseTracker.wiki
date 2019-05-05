@@ -7,8 +7,14 @@
 ## How to Use
 1. Launch Application
 ![Main Page](https://i.imgur.com/rs5XlWi.png)
-2. Enter Information
-3. Adjust Preferences
+2. Add default Gen-Ed program
+![Type Info](https://i.imgur.com/qonfUR7.png)
+3. Select additional programs
+![ ](https://i.imgur.com/PsYCEpl.png)
+4. Click "Add program"
+![ ](https://i.imgur.com/nQixg7g.png)
+5. Once completed click "Continue"
+![ ](https://i.imgur.com/WAFqeSX.png)
 4. (Optional) Save Preferences
 5. View Generated Schedule
 ## Getting Started
