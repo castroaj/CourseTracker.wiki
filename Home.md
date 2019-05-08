@@ -15,8 +15,15 @@
 ![ ](https://i.imgur.com/nQixg7g.png)
 5. Once completed click "Continue"
 ![ ](https://i.imgur.com/WAFqeSX.png)
-4. (Optional) Save Preferences
-5. View Generated Schedule
+6. Browse Selected programs
+![ ](https://i.imgur.com/UDbqisI.png)
+7. Select completed classes or change preference 
+![ ](https://i.imgur.com/4jyZgA2.png)
+8. Select save to confirm class modification
+![ ](https://i.imgur.com/3ETBjFD.png)
+9. Repeat for applicable classes and click Done
+![ ](https://i.imgur.com/2xOeP7u.png)
+7. View Generated Schedule
 ## Getting Started
 ## Customization
 * Creating Custom Program
