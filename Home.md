@@ -4,6 +4,19 @@
 * Zeru Tadesse
 * Garrett Christian
 # The Product
+## Features: Completed
+* Users can add programs to their planner 
+* Users can graphically view cluster information: # of options, # of classes required, # of classes marked as complete
+* Users can set their class preference (upcoming feature), and mark classes as complete
+* Users can access the general education program
+* Users can access CS Major, CS Minor, CIS Minor programs
+* Users can add [custom programs](https://github.com/castroaj/CourseTracker/wiki#customization) 
+## Features: Coming Soon
+* Users can graphically view the progress of a cluster
+* Users can save a planner with all attributes and data
+* Users can load a planner with all attributes and data
+* Users can access all CISE majors and minors
+
 ## How to Use
 1. Launch Application
 ![Main Page](https://i.imgur.com/rs5XlWi.png)
@@ -33,7 +46,3 @@
 3. Change the name (and extension) to [programname].zagp
 ![Old Name](https://i.imgur.com/ho4N4pr.png)
 ![Correct Name](https://i.imgur.com/4AthGfT.png)
-* Others...
-## Features (complete)
-# The Vision
-## Product Functionalities
